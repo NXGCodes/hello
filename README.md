@@ -32,6 +32,6 @@ python3 tests/test.py
 python3 tests/qr.py    # needs python3-opencv
 ```
 
-## Licence
+## Licence and disclaimer
 
-MIT, see [LICENSE](LICENSE).
+MIT, see [LICENSE](LICENSE). Provided as is, without warranty. You use it at your own risk and are responsible for how you use it: read the [disclaimer](DISCLAIMER.md).

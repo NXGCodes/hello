@@ -1,4 +1,6 @@
 <?php
+/* Hello is free software provided as is, without warranty. You use it at your own risk and
+ * are responsible for how you use it. Licence: MIT. See LICENSE and DISCLAIMER.md. */
 /**
  * Hello 1.0 by NXG Codes (https://nxgcodes.com).
  * Digital business cards with a QR code and "Save contact", on your own server. One PHP file. MIT licence.
